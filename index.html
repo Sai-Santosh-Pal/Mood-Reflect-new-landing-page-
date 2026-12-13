@@ -22,7 +22,7 @@
                 <div class="h-1 w-full bg-black/60"></div>
             </div>
         </div>
-        <div id="full-links" class="fullmenu z-100 hidden flex-col h-[80vh] w-screen items-center justify-center text-center text-4xl gap-5">
+        <div id="full-links" class="fullmenu opacity-0 z-100 hidden flex-col h-[80vh]  items-center justify-center text-center text-4xl gap-5">
             <a class="hover:italic" onclick="toggleMenu()" href="#">about</a>
             <a class="hover:italic" onclick="toggleMenu()" href="#">product</a>
             <a class="hover:italic" onclick="toggleMenu()" href="#">features</a>
@@ -38,4 +38,34 @@
     </div>
     <script src="index.js"></script>
 </body>
+<style>
+    * {
+        transition: all 0.2s ease-in;
+    }
+    .fullmeu {
+        transition: all 0.2s ease-in;
+    }
+    .slide {
+        animation: slide 1s 1 forwards;
+    }
+    .slideout {
+        animation: slideout 1s 1 forwards;
+    }
+    @keyframes slide {
+        to {
+            opacity: 1;
+        }
+    }
+    @keyframes slideout {
+        0% {
+            opacity: 1;
+        }
+        50% {
+            opacity: 0;
+        }
+        100% {
+            display: none;
+        }
+    }
+</style>
 </html>

@@ -4,13 +4,17 @@ body = document.getElementById('body')
 
 function toggleMenu() {
     if (menuBtn.classList.contains('notshown')) {
+        body.classList.add('overflow-hidden')
         menuBtn.classList.replace('notshown', 'shown')
         menu.classList.replace('hidden', 'flex')
-        body.classList.add('overflow-hidden')
+        menu.classList.remove('slideout')
+        menu.classList.add('slide')
     }
     else {
+        menu.classList.remove('slide')
+        menu.classList.add('slideout')
         body.classList.remove('overflow-hidden')
         menuBtn.classList.replace('shown', 'notshown')
-        menu.classList.replace('flex', 'hidden')
+        // menu.classList.replace('flex', 'hidden')
     }
 }
