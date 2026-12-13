@@ -5,8 +5,11 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Mood Reflect</title>
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
 </head>
-<body id="body" class="bg-yellow-300 tracking-tighter">
+<body id="body" class="overflow-x-hidden bg-yellow-300/80 tracking-tighter">
     <div class="nav w-full flex flex-col items-center justify-center">
         <div class="mt-8 z-100 flex flex-col md:flex-row items-start md:items-center justify-center rounded-xl w-[80%] max-w-[700px] h-15 md:bg-white border-black/10 md:border-1">
             <div class="hidden md:flex long items-center justify-evenly px-5 w-full h-full">
@@ -16,31 +19,45 @@
                 <a class="hover:italic" href="#">contact</a>
                 <a class="hover:italic py-2 px-5 rounded-xl bg-yellow-300" href="#">download</a>
             </div>
-            <div id="menu" onclick="toggleMenu()" class="notshown md:hidden hamburger flex flex-col gap-[0.4rem] w-[1.8rem] cursor-pointer">
+            <div id="menu" onclick="toggleMenu()" class="z-101 notshown md:hidden hamburger flex flex-col gap-[0.4rem] w-[1.8rem] cursor-pointer">
                 <div class="h-1 w-full bg-black/60"></div>
                 <div class="h-1 w-full bg-black/60"></div>
                 <div class="h-1 w-full bg-black/60"></div>
             </div>
         </div>
-        <div id="full-links" class="fullmenu opacity-0 z-100 hidden flex-col h-[80vh]  items-center justify-center text-center text-4xl gap-5">
-            <a class="hover:italic" onclick="toggleMenu()" href="#">about</a>
-            <a class="hover:italic" onclick="toggleMenu()" href="#">product</a>
-            <a class="hover:italic" onclick="toggleMenu()" href="#">features</a>
-            <a class="hover:italic" onclick="toggleMenu()" href="#">contact</a>
-            <a class="hover:italic py-2 px-5 rounded-xl bg-white text-yellow-500 mt-10" onclick="toggleMenu()" href="#">download</a>
+        <div id="full-links" class="fullmenu bg-yellow-300 z-100 absolute top-0 h-screen w-screen opacity-0 z-100 hidden flex-col h-[80vh]  items-center justify-center text-center text-4xl gap-5">
+            <div id="menu" onclick="toggleMenu()" class="z-101 notshown md:hidden hamburger flex flex-col gap-[0.4rem] w-[1.8rem] h-10 w-10 cursor-pointer items-center flex top-5 left-14 absolute">
+                <div class="h-1 w-8 bg-black/60 rotate-[45deg] top-10 absolute"></div>
+                <div class="h-1 w-8 bg-black/60 rotate-[-45deg] top-10 absolute"></div>
+            </div>
+            <a class="hover:italic text-3xl" onclick="toggleMenu()" href="#">about</a>
+            <a class="hover:italic text-3xl" onclick="toggleMenu()" href="#">product</a>
+            <a class="hover:italic text-3xl" onclick="toggleMenu()" href="#">features</a>
+            <a class="hover:italic text-3xl" onclick="toggleMenu()" href="#">contact</a>
+        </div>
+    </div>
+    <div class="h-[95vh] px-10 gap-5 flex items-center flex-col text-center justify-center">
+        <div class="text-6xl font-[800] tracking-tight">Mood Reflect</div>
+        <div class="w-110">a mental wellness app that tracks your moods and dreams.<br><span class="text-black/80 italic">designed for students, by students.</span></div>
+        <div class="button w-80 justify-center h-10 flex gap-2">
+            <a href="#" class="h-full bg-yellow-300 border-2 px-7 py-5 border-yellow-500/80 rounded-lg flex items-center justify-center text-center hover:px-10">
+                Download Now
+            </a>
+            <a href="#" class="hover:not-italic h-full w-30 italic flex items-center justify-center text-center">learn more</a>
+        </div>
+        <div class="image h-85 w-100 mt-10">
+            <img src="assets/undraw_mindfulness_d853.svg" class="absolute w-100 bottom-[26vh]" alt="">
         </div>
     </div>
     <div class="h-[90vh] flex items-center justify-center">
-        <div class="text-5xl font-bold tracking-tighter">Mood Reflect</div>
-    </div>
-    <div class="h-[90vh] flex items-center justify-center">
-        <div class="text-5xl font-bold tracking-tighter">second </div>
+        <div class="text-5xl font-bold">second </div>
     </div>
     <script src="index.js"></script>
 </body>
 <style>
     * {
         transition: all 0.2s ease-in;
+        font-family: "Inter";
     }
     .fullmeu {
         transition: all 0.2s ease-in;
