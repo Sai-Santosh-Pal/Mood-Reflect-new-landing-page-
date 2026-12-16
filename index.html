@@ -9,7 +9,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
 </head>
-<body id="body" class="overflow-x-hidden bg-yellow-300/80 tracking-tighter">
+<body id="body" class="overflow-x-hidden bg-yellow-300/60 tracking-tighter">
     <div class="nav w-full flex flex-col items-center justify-center">
         <div class="mt-8 z-100 flex flex-col md:flex-row items-start md:items-center justify-center rounded-xl w-[80%] max-w-[700px] h-15 md:bg-white border-black/10 md:border-1">
             <div class="hidden md:flex long items-center justify-evenly px-5 w-full h-full">
@@ -58,11 +58,10 @@
                 Iste quia aperiam mollitia nostrum harum, cumque impedit? Maiores voluptatibus ab incidunt quis molestiae molestias eveniet dolorem expedita neque in dignissimos fugiat voluptatem voluptate, dolorum labore error consectetur. Unde, magnam?
                 Asperiores molestiae dolorem eligendi voluptates eius eaque! Deserunt fugiat ut facilis cupiditate nostrum sequi maiores unde quos facere, perferendis pariatur quae nihil, eos vitae nemo accusamus ex illo soluta corporis?</div>
             </div>
-            <div class="left w-full md:h-[100%] md:h-[500px] bg-green-100 h-full md:mt-0 mt-8">
-                <div class="z-100 absolute bg-yellow-300/0  h-[500px] w-[500px]"></div>
-                <div class="image z-10 absolute  rounded-lg">
-                    <img src="/assets/mentalhealth.jpg" class=" h-[500px] hue-rotate-[20deg]  sepia-[80%] rounded-lg saturate-[400%]  brightness-[110%] w-[500px] bg-red-100 object-cover object-[70%_30%]" alt="" srcset="">
-                </div>
+            <div class="left relative w-full md:h-[100%] md:h-[500px] overflow-hidden h-full rounded-[20px] md:mt-0 mt-8">
+                <!-- <div class="z-100 absolute  h-[500px] w-[500px]"></div> -->
+                <img src="assets/mentalhealth.jpg" class="saturate-[140%] brightness-[110%] object-cover  h-full object-[75%_60%]" alt="">
+                <div class="absolute inset-0 bg-yellow-400/50 mix-blend-multiply"></div>
             </div>
         </div>
     </div>
@@ -73,6 +72,10 @@
         transition: all 0.2s ease-in;
         font-family: "Inter";
         scroll-behavior: smooth;
+    }
+    *::selection {
+        background-color: #ffc62b;
+        color: #000;
     }
     .overlay {
         background-image: linear-gradient(to bottom, #000000da, #0000005d);
