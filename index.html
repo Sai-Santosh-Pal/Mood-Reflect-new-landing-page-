@@ -13,7 +13,7 @@
     <div class="nav w-full flex flex-col items-center justify-center">
         <div class="mt-8 z-100 flex flex-col md:flex-row items-start md:items-center justify-center rounded-xl w-[80%] max-w-[700px] h-15 md:bg-white border-black/10 md:border-1">
             <div class="hidden md:flex long items-center justify-evenly px-5 w-full h-full">
-                <a class="hover:italic" href="#">about</a>
+                <a class="hover:italic" href="#about">about</a>
                 <a class="hover:italic" href="#">product</a>
                 <a class="hover:italic" href="#">features</a>
                 <a class="hover:italic" href="#">contact</a>
@@ -30,7 +30,7 @@
                 <div class="h-1 w-8 bg-black/60 rotate-[45deg] top-10 absolute"></div>
                 <div class="h-1 w-8 bg-black/60 rotate-[-45deg] top-10 absolute"></div>
             </div>
-            <a class="hover:italic text-3xl" onclick="toggleMenu()" href="#">about</a>
+            <a class="hover:italic text-3xl" onclick="toggleMenu()" href="#about">about</a>
             <a class="hover:italic text-3xl" onclick="toggleMenu()" href="#">product</a>
             <a class="hover:italic text-3xl" onclick="toggleMenu()" href="#">features</a>
             <a class="hover:italic text-3xl" onclick="toggleMenu()" href="#">contact</a>
@@ -49,8 +49,22 @@
             <img src="assets/undraw_mindfulness_d853.svg" class="absolute w-100 bottom-[26vh]" alt="">
         </div>
     </div>
-    <div class="h-[90vh] flex items-center justify-center">
-        <div class="text-5xl font-bold">second </div>
+    <div id="about" class="py-20 pb-[590px] md:pb-20 border-y-1 mb-20 md:flex-row flex-col flex px-10 md:gap-10 gap-2 items-center justify-center">
+        <div class="container flex md:flex-row flex-col items-center justify-between md:max-gap-10 md:gap-[3%] max-w-[1000px] px-7">
+            <div class="right md:max-w-[50%] md:h-[500px] flex flex-col gap-5">
+                <div class="text-5xl font-bold">about the project</div>
+                <div class="content">Lorem ipsum dolor sit amet consectetur adipisicing elit. Alias odit dolorem nulla distinctio. Repellat saepe minima harum, similique deleniti commodi consequuntur hic, alias sequi odio et. Deleniti cupiditate voluptatum eveniet.
+                Sit dolore soluta, quam ipsa dolor unde. Rerum alias quaerat dignissimos ducimus tenetur ipsa libero aspernatur, qui, praesentium, omnis exercitationem. Enim ullam porro quia laudantium laborum, quae labore dolor ea.
+                Iste quia aperiam mollitia nostrum harum, cumque impedit? Maiores voluptatibus ab incidunt quis molestiae molestias eveniet dolorem expedita neque in dignissimos fugiat voluptatem voluptate, dolorum labore error consectetur. Unde, magnam?
+                Asperiores molestiae dolorem eligendi voluptates eius eaque! Deserunt fugiat ut facilis cupiditate nostrum sequi maiores unde quos facere, perferendis pariatur quae nihil, eos vitae nemo accusamus ex illo soluta corporis?</div>
+            </div>
+            <div class="left w-full md:h-[100%] md:h-[500px] bg-green-100 h-full md:mt-0 mt-8">
+                <div class="z-100 absolute bg-yellow-300/0  h-[500px] w-[500px]"></div>
+                <div class="image z-10 absolute  rounded-lg">
+                    <img src="/assets/mentalhealth.jpg" class=" h-[500px] hue-rotate-[20deg]  sepia-[80%] rounded-lg saturate-[400%]  brightness-[110%] w-[500px] bg-red-100 object-cover object-[70%_30%]" alt="" srcset="">
+                </div>
+            </div>
+        </div>
     </div>
     <script src="index.js"></script>
 </body>
@@ -58,6 +72,10 @@
     * {
         transition: all 0.2s ease-in;
         font-family: "Inter";
+        scroll-behavior: smooth;
+    }
+    .overlay {
+        background-image: linear-gradient(to bottom, #000000da, #0000005d);
     }
     .fullmeu {
         transition: all 0.2s ease-in;
