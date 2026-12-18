@@ -18,3 +18,9 @@ function toggleMenu() {
         // menu.classList.replace('flex', 'hidden')
     }
 }
+
+function featureClick(which) {
+    id = "item" + which
+    item = document.getElementById(id)
+    item.add('highlight')
+}
