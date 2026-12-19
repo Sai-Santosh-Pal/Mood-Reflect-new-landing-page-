@@ -16,7 +16,7 @@
             <div class="hidden md:flex long items-center justify-evenly px-5 w-full h-full">
                 <a class="hover:italic" href="#about">about</a>
                 <a class="hover:italic" href="#features">features</a>
-                <a class="hover:italic" href="#">reviews</a>
+                <a class="hover:italic" href="#review">reviews</a>
                 <a class="hover:italic" href="#">contact</a>
                 <a class="hover:italic py-2 px-5 rounded-xl bg-yellow-300" href="#">download</a>
             </div>
@@ -33,7 +33,7 @@
             </div>
             <a class="hover:italic text-3xl" onclick="toggleMenu()" href="#about">about</a>
             <a class="hover:italic text-3xl" onclick="toggleMenu()" href="#features">features</a>
-            <a class="hover:italic text-3xl" onclick="toggleMenu()" href="#">reviews</a>
+            <a class="hover:italic text-3xl" onclick="toggleMenu()" href="#review">reviews</a>
             <a class="hover:italic text-3xl" onclick="toggleMenu()" href="#">contact</a>
         </div>
     </div>
@@ -66,7 +66,7 @@
             </div>
         </div>
     </div>
-    <div id="features" class="py-20 md:pb-20 mb-20 md:flex-row flex-col flex px-10 md:gap-10 gap-2 items-center justify-center">
+    <div id="features" class="py-20 md:pb-20 md:flex-row flex-col flex px-10 md:gap-10 gap-2 items-center justify-center">
         <div class=" flex md:flex-row flex-col items-center justify-center md:gap-[3%] max-w-[1000px] px-7">
             <div class="right border-stone-400/60 border-[0.1px] rounded-lg py-15 px-10 md:max-w-[50%] md:h-[500px] flex flex-col gap-5">
                 <div class="text-5xl font-bold text-center">features</div>
@@ -144,6 +144,66 @@
                 </div>
             </div>
         </div>
+    </div>
+    <div class="flex items-center py-5 justify-center">
+        <div class="h-[1px] w-[100%] bg-stone-500/50 self-center"></div>
+    </div>
+    <div id="review" class="reviews py-20">
+        <div class="heading flex gap-3 items-center flex-col">
+            <div class="text-5xl text-center font-bold">Reviews</div>
+            <div class="italic w-70 text-stone-700/80 text-center">Lorem ipsum, dolor sit amet consectetur adipisicing elit.</div>
+        </div>
+        <div  class="flex items-center justify-center">
+            <div class="review px-10 mt-8 grid gap-5 grid-cols-1 md:grid-cols-2">
+                <div class="review-box max-w-[400px] p-8 rounded-lg border-stone-400 border-[0.1px]">
+                    <div class="text italic">"Lorem, ipsum dolor sit amet consectetur adipisicing elit. Laboriosam aliquid ut iusto cumque, distinctio alias porro cum dicta!"</div>
+                    <div class="person mt-5 w-full flex flex-col items-end">
+                        <div class="user flex gap-2 items-center">
+                            <div class="img w-5 h-5 rounded-full bg-yellow-400"></div>
+                            <div class="name text-right">sai santosh pal</div>
+                        </div>
+                        <div class="userdesc italic text-right w-[60%] leading-tight text-stone-700">founder and developer of mood reflect</div>
+                    </div>
+                </div>
+                <div class="review-box max-w-[400px] p-8 rounded-lg border-stone-400 border-[0.1px]">
+                    <div class="text italic">"Lorem, ipsum dolor sit amet consectetur adipisicing elit. Laboriosam aliquid ut iusto cumque, distinctio alias porro cum dicta!"</div>
+                    <div class="person mt-5 w-full flex flex-col items-end">
+                        <div class="user flex gap-2 items-center">
+                            <div class="img w-5 h-5 rounded-full bg-yellow-400"></div>
+                            <div class="name text-right">sai santosh pal</div>
+                        </div>
+                        <div class="userdesc italic text-right w-[60%] leading-tight text-stone-700">founder and developer of mood reflect</div>
+                    </div>
+                </div>
+                <div class="review-box max-w-[400px] p-8 rounded-lg border-stone-400 border-[0.1px]">
+                    <div class="text italic">"Lorem, ipsum dolor sit amet consectetur adipisicing elit. Laboriosam aliquid ut iusto cumque, distinctio alias porro cum dicta!"</div>
+                    <div class="person mt-5 w-full flex flex-col items-end">
+                        <div class="user flex gap-2 items-center">
+                            <div class="img w-5 h-5 rounded-full bg-yellow-400"></div>
+                            <div class="name text-right">sai santosh pal</div>
+                        </div>
+                        <div class="userdesc italic text-right w-[60%] leading-tight text-stone-700">founder and developer of mood reflect</div>
+                    </div>
+                </div>
+                <div class="review-box max-w-[400px] p-8 rounded-lg border-stone-400 border-[0.1px]">
+                    <div class="text italic">"Lorem, ipsum dolor sit amet consectetur adipisicing elit. Laboriosam aliquid ut iusto cumque, distinctio alias porro cum dicta!"</div>
+                    <div class="person mt-5 w-full flex flex-col items-end">
+                        <div class="user flex gap-2 items-center">
+                            <div class="img w-5 h-5 rounded-full bg-yellow-400"></div>
+                            <div class="name text-right">sai santosh pal</div>
+                        </div>
+                        <div class="userdesc italic text-right w-[60%] leading-tight text-stone-700">founder and developer of mood reflect</div>
+                    </div>
+                </div>
+            </div>
+        </div>  
+    </div>
+    <div class="cta py-15 flex flex-col justify-center text-center bg-yellow-400">
+        <div class="text">
+            <div class="title font-bold text-4xl">Download Now!</div>
+            <div class="desc">download the app for free now</div>
+        </div>
+        <a href="#" class="button cursor-pointer p-3 bg-white rounded-lg w-[fit-content] self-center px-8 mt-5">download now</a>
     </div>
     <script src="index.js"></script>
 </body>
